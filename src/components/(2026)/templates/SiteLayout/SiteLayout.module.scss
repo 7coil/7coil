@@ -1,0 +1,44 @@
+.layout {
+  min-width: 350px;
+  max-width: 1280px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.main {
+  display: flex;
+  margin-top: 2em;
+
+  .navigation {
+    float: left;
+    width: 20%;
+    max-width: 250px;
+    padding: 0 1em;
+  }
+
+  .content {
+    border-left: 5px solid orange;
+
+    padding: 0 1em;
+
+    // ie6
+    float: left;
+    width: 60%;
+
+    // modern
+    flex-grow: 1;
+  }
+
+  @media (max-width: 800px) {
+    .navigation {
+      width: unset;
+      border-left: 5px solid orange;
+    }
+
+    .content {
+      width: unset;
+      border-left: unset;
+    }
+
+    flex-direction: column;
+  }
+}

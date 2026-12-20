@@ -1,0 +1,38 @@
+.header {
+  border-bottom: 5px solid rgb(94, 126, 175);
+
+  .logo {
+    float: left;
+  }
+
+  .aside {
+    float: right;
+    text-align: right;
+
+    .links {
+      background-color: black;
+      color: white;
+      font-size: 8pt;
+      font-weight: bold;
+      padding: 1.5pt 0;
+
+      &List {
+        margin: 0;
+        padding: 0;
+
+        list-style: none;
+      }
+
+      &Item {
+        padding: 0 6pt;
+        white-space: nowrap;
+        color: white;
+        text-decoration: none;
+      }
+    }
+
+    .wordmark {
+      font-size: 24pt;
+    }
+  }
+}

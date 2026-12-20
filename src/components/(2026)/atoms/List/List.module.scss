@@ -1,0 +1,10 @@
+.ul .li {
+  display: list-item;
+  list-style-image: url(./bullet.gif);
+}
+
+.ul .li .li {
+  list-style: none;
+  list-style-image: none;
+  margin: 0.4em 0 0.4em 1em;
+}
