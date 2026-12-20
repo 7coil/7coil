@@ -8,7 +8,7 @@ const SiteNavigation = () => {
         Cool projects
         <Ul>
           <Li>
-            <Link href="/projects/openttd">OpenTTD for LG WebOS</Link>
+            <Link href="/projects/openttd/">OpenTTD for LG WebOS</Link>
           </Li>
         </Ul>
       </Li>
