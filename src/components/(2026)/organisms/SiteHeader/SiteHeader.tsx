@@ -44,7 +44,7 @@ const SiteHeader = () => {
             </Li>
             <Li noListStyle>
               <Link
-                href="https://leondrolio-my.sharepoint.com/personal/leondro_lio_family/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fleondro%5Flio%5Ffamily%2FDocuments%2FCV%2FLeondro%20Lio%20CV%2Epdf&parent=%2Fpersonal%2Fleondro%5Flio%5Ffamily%2FDocuments%2FCV&ga=1"
+                href="https://leondrolio-my.sharepoint.com/:b:/g/personal/leondro_lio_family/ET6pO_TTz2JMqwUD_NIYyHsB7RwNIkLf2bJruFZMYrM7Yw?e=6ZOBI4"
                 target="_blank"
                 className={modules.linksItem}
               >
