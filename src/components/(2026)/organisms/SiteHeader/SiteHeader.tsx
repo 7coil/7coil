@@ -53,9 +53,9 @@ const SiteHeader = () => {
             </Li>
           </Ul>
         </div>
-        <div className={modules.wordmark}>
+        {/* <div className={modules.wordmark}>
           <span>leondrolio.com</span>
-        </div>
+        </div> */}
       </div>
       <div className="clear"></div>
     </div>
