@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import Image from "next/image";
 
 import stephiroth from "./stephiroth.gif";
+import leonic from "./leonic.gif";
 import Link from "next/link";
 
 const Home = () => {
@@ -17,6 +18,9 @@ const Home = () => {
       <h2>My Friends</h2>
       <Link href="https://stephanie-flower.github.io/">
         <Image alt="stephiroth" src={stephiroth} />
+      </Link>
+      <Link href="https://leonic.co.uk/">
+        <Image alt="zanyleonic" src={leonic} />
       </Link>
     </div>
   );
