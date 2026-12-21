@@ -16,10 +16,10 @@ const Home = () => {
       </p>
 
       <h2>My Friends</h2>
-      <Link href="https://stephanie-flower.github.io/">
+      <Link href="//stephanie-flower.github.io/">
         <Image alt="stephiroth" src={stephiroth} />
       </Link>
-      <Link href="https://leonic.co.uk/">
+      <Link href="//leonic.co.uk/">
         <Image alt="zanyleonic" src={leonic} />
       </Link>
     </div>
