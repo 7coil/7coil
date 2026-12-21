@@ -1,4 +1,4 @@
-import modules from "./SiteFooter.module.scss";
+import modules from "./Footer.module.scss";
 
 const SiteFooter = () => {
   return (
